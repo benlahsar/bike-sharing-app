@@ -1,0 +1,190 @@
+{
+  "dataset": {
+    "total_rows": 17379,
+    "target": "cnt",
+    "excluded_columns": [
+      "cnt",
+      "casual",
+      "registered",
+      "instant",
+      "dteday"
+    ],
+    "categorical_features": [
+      "season",
+      "yr",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit"
+    ],
+    "numeric_features": [
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "train_mean_cnt": 144.79687350148652,
+    "temp_atemp_corr_train": 0.992004225240242
+  },
+  "splits": [
+    {
+      "split": "Train (60 %)",
+      "rows": 10427,
+      "ratio": "60 %",
+      "start_date": "2011-01-01",
+      "end_date": "2012-03-15",
+      "mean_cnt": 144.79687350148652
+    },
+    {
+      "split": "Validation (20 %)",
+      "rows": 3476,
+      "ratio": "20 %",
+      "start_date": "2012-03-15",
+      "end_date": "2012-08-07",
+      "mean_cnt": 264.15736478711165
+    },
+    {
+      "split": "Test (20 %)",
+      "rows": 3476,
+      "ratio": "20 %",
+      "start_date": "2012-08-07",
+      "end_date": "2012-12-31",
+      "mean_cnt": 248.75460299194475
+    }
+  ],
+  "hyperparameters": {
+    "alpha_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "cv": "TimeSeriesSplit(n_splits=5)",
+    "scoring": "neg_mean_absolute_error",
+    "ridge_best_alpha": 0.01,
+    "ridge_cv_mae": 67.57415859732131,
+    "lasso_best_alpha": 0.01,
+    "lasso_cv_mae": 67.6691244124548,
+    "lasso_max_iter": 20000
+  },
+  "metrics": {
+    "validation": {
+      "LinearRegression": {
+        "MAE": 106.43122796710259,
+        "MSE": 19284.55132582851,
+        "RMSE": 138.8688277686123,
+        "R2": 0.5847223395623121
+      },
+      "Ridge": {
+        "MAE": 106.4309508538196,
+        "MSE": 19284.7984846766,
+        "RMSE": 138.8697176661514,
+        "R2": 0.5847170171907174
+      },
+      "Lasso": {
+        "MAE": 106.46516058190983,
+        "MSE": 19311.15623266717,
+        "RMSE": 138.9645862537185,
+        "R2": 0.5841494237976956
+      },
+      "DummyRegressor": {
+        "MAE": 187.66002634017664,
+        "MSE": 60684.65556851352,
+        "RMSE": 246.34255736375215,
+        "R2": -0.30679637618566713
+      }
+    },
+    "test": {
+      "LinearRegression": {
+        "MAE": 105.73616138130357,
+        "MSE": 20651.941211591835,
+        "RMSE": 143.70783281224388,
+        "R2": 0.5751814201746852
+      },
+      "Ridge": {
+        "MAE": 105.73548356971982,
+        "MSE": 20652.870570462845,
+        "RMSE": 143.71106627696716,
+        "R2": 0.5751623028959905
+      },
+      "Lasso": {
+        "MAE": 105.76621477811301,
+        "MSE": 20690.244931192537,
+        "RMSE": 143.8410404967669,
+        "R2": 0.5743934975481351
+      },
+      "DummyRegressor": {
+        "MAE": 179.49690767518118,
+        "MSE": 59420.76408823136,
+        "RMSE": 243.76374646003322,
+        "R2": -0.22230856428783108
+      }
+    }
+  },
+  "top_coefficients": [
+    {
+      "feature": "categorical__hr_17",
+      "coefficient": 194.21188549792953,
+      "abs_coefficient": 194.21188549792953
+    },
+    {
+      "feature": "categorical__hr_18",
+      "coefficient": 169.06620479230963,
+      "abs_coefficient": 169.06620479230963
+    },
+    {
+      "feature": "categorical__hr_8",
+      "coefficient": 145.32743397102726,
+      "abs_coefficient": 145.32743397102726
+    },
+    {
+      "feature": "categorical__hr_4",
+      "coefficient": -126.26157794856645,
+      "abs_coefficient": 126.26157794856645
+    },
+    {
+      "feature": "categorical__hr_3",
+      "coefficient": -122.7514182868842,
+      "abs_coefficient": 122.7514182868842
+    },
+    {
+      "feature": "categorical__hr_2",
+      "coefficient": -114.04588014339309,
+      "abs_coefficient": 114.04588014339309
+    },
+    {
+      "feature": "categorical__hr_5",
+      "coefficient": -113.45057029334588,
+      "abs_coefficient": 113.45057029334588
+    },
+    {
+      "feature": "categorical__hr_1",
+      "coefficient": -108.04465646840603,
+      "abs_coefficient": 108.04465646840603
+    },
+    {
+      "feature": "categorical__hr_0",
+      "coefficient": -94.83853629659502,
+      "abs_coefficient": 94.83853629659502
+    },
+    {
+      "feature": "categorical__hr_19",
+      "coefficient": 85.20037468001367,
+      "abs_coefficient": 85.20037468001367
+    },
+    {
+      "feature": "categorical__hr_16",
+      "coefficient": 74.82508428956251,
+      "abs_coefficient": 74.82508428956251
+    },
+    {
+      "feature": "categorical__hr_23",
+      "coefficient": -70.31250414544459,
+      "abs_coefficient": 70.31250414544459
+    }
+  ],
+  "linear_intercept": 145.8024852203872
+}

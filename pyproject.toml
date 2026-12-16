@@ -1,0 +1,14 @@
+[project]
+name = "bike-sharing-app"
+version = "0.1.0"
+description = "Application Streamlit pour la prévision horaire de la demande de vélos (UCI Bike Sharing Dataset)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "altair>=5.0.0",
+    "joblib>=1.4.0",
+    "numpy>=2.0.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.6.0",
+    "streamlit>=1.40.0",
+]
